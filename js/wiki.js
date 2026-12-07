@@ -18,7 +18,7 @@
     { keys: "items weapons leaves map gear battery wire ammo sword shards", href: "items/index.html" },
     { keys: "enemies bosses thorn king duchess killer beat abomination shark", href: "enemies/index.html" },
     { keys: "mechanics battle fight act mercy spare difficulty controls save", href: "mechanics/index.html" },
-    { keys: "development history credits poio alejandro github v113", href: "development/index.html" }
+    { keys: "development history credits github v113", href: "development/index.html" }
   ];
 
   function root() {

@@ -1,6 +1,6 @@
 # WORLDS wiki
 
-A public wiki for [WORLDS](https://alejack77.github.io/worlds-game/), the pixel-art game by Alejandro Jack and Poio.
+A public wiki for [WORLDS](https://alejack77.github.io/worlds-game/), the pixel-art game by Laszlo and Bosco Jack.
 
 Live site: https://alejack77.github.io/worlds-wiki/
 
